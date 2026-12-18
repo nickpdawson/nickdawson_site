@@ -17,6 +17,12 @@ import linksData from '../data/links.json';
   </p>
 
   <section class="wall">
+    <article class="wall-item">
+      <p class="eyebrow">{linksData.featured.label}</p>
+      <h2><a href={linksData.featured.href}>{linksData.featured.title}</a><span class="arrow">→</span></h2>
+      <p>{linksData.featured.note}</p>
+    </article>
+
     {linksData.groups.map((group: { label: string; items: { label: string; href: string; note?: string }[] }) => (
       <article class="wall-item">
         <p class="eyebrow">{group.label}</p>

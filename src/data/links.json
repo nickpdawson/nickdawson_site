@@ -1,4 +1,10 @@
 {
+  "featured": {
+    "label": "New on the App Store",
+    "title": "Download Turn Pro",
+    "href": "https://apps.apple.com/app/turn-pro-ski-analysis/id6801680495",
+    "note": "Ski video analysis on iPhone. Free."
+  },
   "groups": [
     {
       "label": "Sites",
@@ -7,7 +13,8 @@
         { "label": "foundlight.net", "href": "https://foundlight.net", "note": "Photography" },
         { "label": "ownchart.me", "href": "https://www.ownchart.me", "note": "OwnChart" },
         { "label": "Ready Trainer One", "href": "https://readytrainerone.com/" },
-        { "label": "Your Healthcare Agent", "href": "https://yourhealthcareagent.org/" }
+        { "label": "Your Healthcare Agent", "href": "https://yourhealthcareagent.org/" },
+        { "label": "Shift Human apps", "href": "https://shifthuman.org/apps/", "note": "Everything I have on the App Store" }
       ]
     },
     {
